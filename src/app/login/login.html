@@ -1,1 +1,16 @@
-<p>login works!</p>
+<h1>Get and set field value</h1>
+<h2>Username is: {{ displayName }}</h2>
+
+<input type="text" (input)="getName($event)" value = "{{name}}" placeholder="Enter your name"><br><br>
+<button (click)="showName()">displayname</button>
+
+<button (click)="setName()">setName</button>
+<hr>
+<h1>Email id:{{email}}</h1>
+<input type ="email" #emailfield>
+<button (click) = "getEmail(emailfield.value)" >Get Email</button>
+<br>
+<br>
+<button (click)="setEmail()">Set Email</button>
+
+

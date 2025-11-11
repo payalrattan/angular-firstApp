@@ -1,1 +1,12 @@
-<button (click)="handleClick()">click me</button>
+<h1>If else</h1>
+
+
+<button (click)="toggleDiv()">{{showDiv?"show purple div":"show red show"}}</button>
+
+<hr>
+@if(showDiv){
+    <div style ="background-color: red; color: black; height:300px; width:300px">red div</div>
+}
+@else{
+    <div style ="background-color: rgb(140, 0, 255); color:black; height:300px; width:300px">Purple div</div>
+}

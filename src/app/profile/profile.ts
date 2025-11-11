@@ -7,7 +7,9 @@ import { Component } from '@angular/core';
   styleUrl: './profile.css',
 })
 export class Profile {
-handleClick(){
-    alert("button clicked")
+  showDiv = true;
+  toggleDiv(){
+    this.showDiv = !(this.showDiv)
   }
+ 
 }

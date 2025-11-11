@@ -1,0 +1,28 @@
+<h1>{{counter}}</h1>
+<button (click)="handleCounter('plus')">increement</button>
+<button (click)="handleCounter('reset')">reset</button>
+<button (click) ="handleCounter('minus')">decreement</button>
+<hr/>
+<h1>Else if || control flow</h1>
+<button (click)="displayColor('aqua')">aqua</button>
+<button (click)="displayColor('green')">green</button>
+<button (click)="displayColor('yellow')">yellow</button>
+<button (click)="displayColor('other')">other</button>
+Enter text<input type ="text">
+
+@if(showdiv=="aqua")
+{
+<div style="background-color: aqua; width:100px;height:100px"></div>
+}
+@else if(showdiv=="green")
+{
+<div style="background-color: rgb(0, 255, 115); width:100px;height:100px"></div>
+}
+@else if(showdiv=="yellow")
+{
+<div style="background-color: rgb(200, 255, 0); width:100px;height:100px"></div>
+}
+@else{
+<div style="background-color: rgb(255, 0, 81); width:100px;height:100px"></div>
+
+}
